@@ -1,0 +1,176 @@
+/* Import a modern font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(115deg, #1e1e2f, #252542, #101019);
+  color: #ffffff;
+  min-height: 100vh;
+  padding: 0;
+  margin: 0;
+}
+
+/* Main container fade-in animation */
+.max-w-6xl {
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Glassmorphism card style */
+section {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: rgba(0, 0, 0, 0.4) 0px 8px 24px;
+  border-radius: 16px;
+  padding: 20px;
+  backdrop-filter: blur(12px);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Floating hover effect */
+section:hover {
+  transform: translateY(-6px);
+  box-shadow: rgba(0, 0, 0, 0.55) 0px 10px 30px;
+}
+
+/* Titles */
+h1, h2, h3 {
+  color: #ffffff;
+  background: linear-gradient(90deg, #a78bfa, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Input + Select styling */
+input, select {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  padding: 10px;
+  border-radius: 10px;
+  width: 100%;
+  transition: 0.3s ease;
+}
+
+input:focus, select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 10px rgba(99, 102, 241, 0.6);
+  outline: none;
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+}
+
+/* Primary button */
+.bg-gray-900 {
+  background: linear-gradient(90deg, #6366f1, #4338ca);
+  color: #ffffff;
+  border: none;
+}
+
+.bg-gray-900:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.7);
+}
+
+/* Secondary buttons */
+button:not(.bg-gray-900) {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+button:not(.bg-gray-900):hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: scale(1.05);
+}
+
+/* Pills (Goals, Segments, CTAs) */
+span.px-3, button.px-3 {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  border-radius: 20px;
+  padding: 6px 14px;
+  transition: 0.3s ease;
+}
+
+span.px-3:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-3px);
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+thead {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+tbody tr {
+  transition: 0.3s ease;
+}
+
+tbody tr:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* Fix for dropdown (select startup type) turning white */
+select {
+  background: rgba(30, 30, 50, 0.8) !important; /* dark background */
+  color: #ffffff !important; /* white text */
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Dropdown when options are shown */
+select option {
+  background-color: #1a1a2e;  /* dark background */
+  color: white;               /* white text */
+}
+
+/* When an option is hovered */
+select option:hover {
+  background-color: #4c4cff; /* neon-ish hover highlight */
+  color: #fff;
+}
+
+/* When an option is selected */
+select option:checked {
+  background-color: #6d5dfc; /* selected highlight color */
+  color: #ffffff;
+}
+
